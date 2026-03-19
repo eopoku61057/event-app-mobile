@@ -1,0 +1,11 @@
+specVersion: "v1beta"
+serviceId: "event-app-6d936-service"
+location: "us-central1"
+schema:
+  source: "./schema"
+  datasource:
+    postgresql:
+      database: "fdcdb"
+      cloudSql:
+        instanceId: "event-app-6d936"
+connectorDirs: ["./connector"]

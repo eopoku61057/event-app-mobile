@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "787595373638",
+    "project_id": "event-app-6d936",
+    "storage_bucket": "event-app-6d936.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787595373638:android:71176e6c199a35ea6c2e47",
+        "android_client_info": {
+          "package_name": "com.afrocode.events.afrocode_events"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCydcX6YyDI5YtYoVQ2v_Nw1PtsDn7Jkk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

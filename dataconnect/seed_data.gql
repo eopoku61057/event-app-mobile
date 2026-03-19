@@ -1,0 +1,73 @@
+mutation SeedEvents {
+  event1: event_insert(data: {
+    title: "Afro Nation Ghana 2026",
+    description: "The biggest Afrobeats festival in West Africa returns to Accra with international and local artists.",
+    date: "2026-04-12",
+    time: "4:00 PM",
+    location: "Black Star Square, Accra",
+    ticketPrice: 150.00,
+    totalTickets: 5000,
+    imageUrl: "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=800",
+    createdAt_expr: "request.time"
+  })
+
+  event2: event_insert(data: {
+    title: "Tech in Ghana Summit",
+    description: "Annual technology conference bringing together developers, startups, and investors across Ghana.",
+    date: "2026-04-20",
+    time: "9:00 AM",
+    location: "Kempinski Hotel, Accra",
+    ticketPrice: 50.00,
+    totalTickets: 300,
+    imageUrl: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800",
+    createdAt_expr: "request.time"
+  })
+
+  event3: event_insert(data: {
+    title: "Accra Food Festival",
+    description: "Explore the best of Ghanaian cuisine with top chefs, food trucks, and cooking demonstrations.",
+    date: "2026-04-25",
+    time: "11:00 AM",
+    location: "Osu Oxford Street, Accra",
+    ticketPrice: 0.00,
+    totalTickets: 1000,
+    imageUrl: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800",
+    createdAt_expr: "request.time"
+  })
+
+  event4: event_insert(data: {
+    title: "Detty December Concert",
+    description: "The ultimate end-of-year party featuring top Ghanaian and Nigerian artists.",
+    date: "2026-05-03",
+    time: "7:00 PM",
+    location: "National Theatre, Accra",
+    ticketPrice: 200.00,
+    totalTickets: 2000,
+    imageUrl: "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800",
+    createdAt_expr: "request.time"
+  })
+
+  event5: event_insert(data: {
+    title: "Kumasi Art Exhibition",
+    description: "Showcasing contemporary Ghanaian art from emerging and established artists in the Ashanti Region.",
+    date: "2026-05-10",
+    time: "10:00 AM",
+    location: "Centre for National Culture, Kumasi",
+    ticketPrice: 20.00,
+    totalTickets: 200,
+    imageUrl: "https://images.unsplash.com/photo-1531243269054-5ebf6f34081e?w=800",
+    createdAt_expr: "request.time"
+  })
+
+  event6: event_insert(data: {
+    title: "Beach Yoga & Wellness Retreat",
+    description: "A day of yoga, meditation, and wellness activities on the beautiful beaches of Cape Coast.",
+    date: "2026-05-17",
+    time: "6:00 AM",
+    location: "Coconut Grove Beach Resort, Cape Coast",
+    ticketPrice: 75.00,
+    totalTickets: 50,
+    imageUrl: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800",
+    createdAt_expr: "request.time"
+  })
+}

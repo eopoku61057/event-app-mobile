@@ -1,0 +1,54 @@
+mutation CreateUser($displayName: String!, $email: String!, $photoUrl: String) @auth(level: PUBLIC) {
+  user_insert(data: {
+    displayName: $displayName,
+    email: $email,
+    photoUrl: $photoUrl,
+    createdAt_expr: "request.time"
+  })
+}
+
+mutation CreateEvent(
+  $title: String!,
+  $description: String!,
+  $date: Date!,
+  $time: String!,
+  $location: String!,
+  $ticketPrice: Float!,
+  $totalTickets: Int!,
+  $imageUrl: String,
+  $organizerId: UUID
+) @auth(level: PUBLIC) {
+  event_insert(data: {
+    title: $title,
+    description: $description,
+    date: $date,
+    time: $time,
+    location: $location,
+    ticketPrice: $ticketPrice,
+    totalTickets: $totalTickets,
+    imageUrl: $imageUrl,
+    organizerId: $organizerId,
+    createdAt_expr: "request.time"
+  })
+}
+
+mutation PurchaseTicket(
+  $eventId: UUID!,
+  $purchaserId: UUID!,
+  $quantity: Int!,
+  $totalPrice: Float!,
+  $ticketCode: String!
+) @auth(level: PUBLIC) {
+  ticket_insert(data: {
+    eventId: $eventId,
+    purchaserId: $purchaserId,
+    quantity: $quantity,
+    totalPrice: $totalPrice,
+    ticketCode: $ticketCode,
+    purchaseDate_expr: "request.time"
+  })
+}
+
+mutation DeleteEvent($id: UUID!) @auth(level: PUBLIC) {
+  event_delete(id: $id)
+}

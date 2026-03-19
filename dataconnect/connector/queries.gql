@@ -1,0 +1,87 @@
+query ListEvents @auth(level: PUBLIC) {
+  events(orderBy: [{ date: ASC }]) {
+    id
+    title
+    description
+    date
+    time
+    location
+    ticketPrice
+    totalTickets
+    imageUrl
+    organizerId
+    createdAt
+  }
+}
+
+query GetEvent($id: UUID!) @auth(level: PUBLIC) {
+  event(id: $id) {
+    id
+    title
+    description
+    date
+    time
+    location
+    ticketPrice
+    totalTickets
+    imageUrl
+    organizerId
+    createdAt
+  }
+}
+
+query ListUsers @auth(level: PUBLIC) {
+  users {
+    id
+    displayName
+    email
+    photoUrl
+    createdAt
+  }
+}
+
+query GetUser($id: UUID!) @auth(level: PUBLIC) {
+  user(id: $id) {
+    id
+    displayName
+    email
+    photoUrl
+    createdAt
+  }
+}
+
+query ListTicketsByUser($purchaserId: UUID!) @auth(level: PUBLIC) {
+  tickets(where: { purchaserId: { eq: $purchaserId } }) {
+    id
+    eventId
+    purchaserId
+    quantity
+    totalPrice
+    ticketCode
+    purchaseDate
+    event {
+      id
+      title
+      date
+      time
+      location
+      imageUrl
+    }
+  }
+}
+
+query ListTicketsByEvent($eventId: UUID!) @auth(level: PUBLIC) {
+  tickets(where: { eventId: { eq: $eventId } }) {
+    id
+    purchaserId
+    quantity
+    totalPrice
+    ticketCode
+    purchaseDate
+    purchaser {
+      id
+      displayName
+      email
+    }
+  }
+}
