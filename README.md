@@ -2,6 +2,10 @@
 
 A new Flutter project.
 
+## iOS signing (CI)
+
+GitHub Actions iOS deploy uses `.p12` + provisioning profile secrets. See **[docs/ios-signing-ci.md](docs/ios-signing-ci.md)** for required secrets and how to encode them.
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
