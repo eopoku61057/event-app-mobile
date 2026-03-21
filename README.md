@@ -2,6 +2,14 @@
 
 A new Flutter project.
 
+## iOS signing (CI)
+
+GitHub Actions iOS deploy uses `.p12` + provisioning profile secrets. See **[docs/ios-signing-ci.md](docs/ios-signing-ci.md)** for required secrets and how to encode them.
+
+## Android release (R8 / App Bundle)
+
+If `minifyReleaseWithR8` fails on CI, see **[docs/android-release-r8.md](docs/android-release-r8.md)**.
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
